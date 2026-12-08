@@ -1,0 +1,32 @@
+{
+  "windows": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.14.1+cu130",
+  "cuda_build": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "vram_bytes": 8518369280,
+  "torch_arch_list": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "operation": "x @ x",
+  "result_device": "cuda:0",
+  "result": [
+    [
+      7.0,
+      10.0
+    ],
+    [
+      15.0,
+      22.0
+    ]
+  ]
+}

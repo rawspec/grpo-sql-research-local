@@ -1,0 +1,40 @@
+W1208 21:49:54.134000 30576 Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+.venv\Lib\site-packages\bitsandbytes\backends\cuda\ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+Старт LoRA GRPO: mode=full, init_adapter=None, num_generations=2, max_completion_length=256, beta=0.04, dry_run=True
+
+  0%|          | 0/5 [00:00<?, ?it/s]
+ 20%|██        | 1/5 [00:14<00:58, 14.52s/it]
+
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 0.0, 'num_tokens': 1238.0, 'completions/mean_length': 42.0, 'completions/min_length': 22.0, 'completions/max_length': 62.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 42.0, 'completions/min_terminated_length': 22.0, 'completions/max_terminated_length': 62.0, 'rewards/format_reward/mean': 0.0, 'rewards/format_reward/std': 0.0, 'rewards/syntax_reward/mean': 0.0, 'rewards/syntax_reward/std': 0.0, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.0, 'reward_std': 0.0, 'frac_reward_zero_std': 1.0, 'kl': 0.0, 'entropy': 1.4313199520111084, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.03}
+
+ 20%|██        | 1/5 [00:14<00:58, 14.52s/it]
+ 40%|████      | 2/5 [00:22<00:31, 10.39s/it]
+
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 1e-05, 'num_tokens': 2626.0, 'completions/mean_length': 81.0, 'completions/min_length': 54.0, 'completions/max_length': 108.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 81.0, 'completions/min_terminated_length': 54.0, 'completions/max_terminated_length': 108.0, 'rewards/format_reward/mean': 0.0, 'rewards/format_reward/std': 0.0, 'rewards/syntax_reward/mean': 0.0, 'rewards/syntax_reward/std': 0.0, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.0, 'reward_std': 0.0, 'frac_reward_zero_std': 1.0, 'kl': 0.0, 'entropy': 1.0386223793029785, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.05}
+
+ 40%|████      | 2/5 [00:22<00:31, 10.39s/it]
+ 60%|██████    | 3/5 [00:37<00:25, 12.75s/it]
+
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 8.535533905932739e-06, 'num_tokens': 4065.0, 'completions/mean_length': 131.5, 'completions/min_length': 60.0, 'completions/max_length': 203.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 131.5, 'completions/min_terminated_length': 60.0, 'completions/max_terminated_length': 203.0, 'rewards/format_reward/mean': 0.0, 'rewards/format_reward/std': 0.0, 'rewards/syntax_reward/mean': 0.0, 'rewards/syntax_reward/std': 0.0, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.0, 'reward_std': 0.0, 'frac_reward_zero_std': 1.0, 'kl': 0.0, 'entropy': 2.0699931383132935, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.07}
+
+ 60%|██████    | 3/5 [00:37<00:25, 12.75s/it]
+ 80%|████████  | 4/5 [00:53<00:14, 14.08s/it]
+
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 5e-06, 'num_tokens': 5380.0, 'completions/mean_length': 78.5, 'completions/min_length': 45.0, 'completions/max_length': 112.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 78.5, 'completions/min_terminated_length': 45.0, 'completions/max_terminated_length': 112.0, 'rewards/format_reward/mean': 0.0, 'rewards/format_reward/std': 0.0, 'rewards/syntax_reward/mean': 0.0, 'rewards/syntax_reward/std': 0.0, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.0, 'reward_std': 0.0, 'frac_reward_zero_std': 1.0, 'kl': 0.0, 'entropy': 2.190191924571991, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.1}
+
+ 80%|████████  | 4/5 [00:53<00:14, 14.08s/it]
+100%|██████████| 5/5 [01:06<00:00, 13.78s/it]
+
+{'loss': 0.0, 'grad_norm': 0.0, 'learning_rate': 1.4644660940672628e-06, 'num_tokens': 6689.0, 'completions/mean_length': 77.5, 'completions/min_length': 66.0, 'completions/max_length': 89.0, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 77.5, 'completions/min_terminated_length': 66.0, 'completions/max_terminated_length': 89.0, 'rewards/format_reward/mean': 0.0, 'rewards/format_reward/std': 0.0, 'rewards/syntax_reward/mean': 0.0, 'rewards/syntax_reward/std': 0.0, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.0, 'reward_std': 0.0, 'frac_reward_zero_std': 1.0, 'kl': 0.0, 'entropy': 1.91471266746521, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.12}
+
+100%|██████████| 5/5 [01:06<00:00, 13.78s/it]
+
+{'train_runtime': 66.9625, 'train_samples_per_second': 0.149, 'train_steps_per_second': 0.075, 'train_loss': 0.0, 'epoch': 0.12}
+
+100%|██████████| 5/5 [01:06<00:00, 13.78s/it]
+100%|██████████| 5/5 [01:06<00:00, 13.39s/it]
+.venv\Lib\site-packages\peft\utils\save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+LoRA GRPO (full) адаптер сохранён в results/diagnostic\adapter
+Логи GRPO сохранены в results/diagnostic\training.json

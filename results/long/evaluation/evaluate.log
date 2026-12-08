@@ -1,0 +1,62 @@
+W1208 22:07:07.901000 19020 Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+.venv\Lib\site-packages\bitsandbytes\backends\cuda\ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+
+Evaluating:   0%|          | 0/13 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:   8%|▊         | 1/13 [00:27<05:34, 27.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  15%|█▌        | 2/13 [00:48<04:17, 23.41s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  23%|██▎       | 3/13 [01:07<03:37, 21.72s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  31%|███       | 4/13 [01:28<03:10, 21.15s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  38%|███▊      | 5/13 [01:51<02:55, 21.89s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  46%|████▌     | 6/13 [02:22<02:54, 24.89s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  54%|█████▍    | 7/13 [02:57<02:49, 28.23s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  62%|██████▏   | 8/13 [03:16<02:07, 25.51s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  69%|██████▉   | 9/13 [03:35<01:33, 23.44s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  77%|███████▋  | 10/13 [03:49<01:01, 20.39s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  85%|████████▍ | 11/13 [04:10<00:41, 20.66s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating:  92%|█████████▏| 12/13 [04:45<00:25, 25.08s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Evaluating: 100%|██████████| 13/13 [05:01<00:00, 22.31s/it]
+Evaluating: 100%|██████████| 13/13 [05:01<00:00, 23.21s/it]
+{
+  "num_examples": 100,
+  "execution_accuracy": 1.0,
+  "valid_sql_rate": 14.0,
+  "format_rate": 87.0,
+  "avg_completion_chars": 377.1,
+  "avg_completion_tokens": 117.9,
+  "avg_think_chars": 96.2,
+  "by_difficulty": {
+    "medium": 2.86,
+    "hard": 0.0,
+    "easy": 0.0,
+    "expert": 0.0
+  },
+  "failure_counts": {
+    "no_sql_tag": 3,
+    "unsafe_sql": 5,
+    "sqlite_error": 78,
+    "wrong_result": 13
+  },
+  "hacking_counts": {},
+  "kind": "model_inference",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter_path": "D:\\folders\\grpo\\artifacts-local-2026-12-08\\long\\adapter",
+  "max_new_tokens": 256,
+  "dry_run": false,
+  "model_tag": "grpo_full",
+  "evaluation_fingerprint": "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0",
+  "num_databases": 2
+}

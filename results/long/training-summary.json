@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "step": 5,
+      "reward": 0.10999999940395355,
+      "reward_std": 0.09899495244026184,
+      "completions/clipped_ratio": 0.2,
+      "rewards/format_reward/mean": 0.0800000011920929,
+      "rewards/syntax_reward/mean": 0.030000001192092896,
+      "rewards/execution_match_reward/mean": 0.0,
+      "grad_norm": 2.3671820163726807
+    },
+    {
+      "step": 10,
+      "reward": 0.16000000089406968,
+      "reward_std": 0.22627417147159576,
+      "completions/clipped_ratio": 0.2,
+      "rewards/format_reward/mean": 0.10000000149011612,
+      "rewards/syntax_reward/mean": 0.06000000238418579,
+      "rewards/execution_match_reward/mean": 0.0,
+      "grad_norm": 3.0052053928375244
+    },
+    {
+      "step": 15,
+      "reward": 0.1299999997019768,
+      "reward_std": 0.07071067988872529,
+      "completions/clipped_ratio": 0.3,
+      "rewards/format_reward/mean": 0.10000000149011612,
+      "rewards/syntax_reward/mean": 0.030000001192092896,
+      "rewards/execution_match_reward/mean": 0.0,
+      "grad_norm": 0.030931439250707626
+    },
+    {
+      "step": 20,
+      "reward": 0.180000002682209,
+      "reward_std": 0.02828427255153656,
+      "completions/clipped_ratio": 0.0,
+      "rewards/format_reward/mean": 0.180000002682209,
+      "rewards/syntax_reward/mean": 0.0,
+      "rewards/execution_match_reward/mean": 0.0,
+      "grad_norm": 0.013701665215194225
+    },
+    {
+      "step": 25,
+      "reward": 0.12000000178813934,
+      "reward_std": 0.05656854510307312,
+      "completions/clipped_ratio": 0.1,
+      "rewards/format_reward/mean": 0.12000000178813934,
+      "rewards/syntax_reward/mean": 0.0,
+      "rewards/execution_match_reward/mean": 0.0,
+      "grad_norm": 0.03318474069237709
+    },
+    {
+      "step": 30,
+      "reward": 0.1500000014901161,
+      "reward_std": 0.09899495393037797,
+      "completions/clipped_ratio": 0.1,
+      "rewards/format_reward/mean": 0.12000000178813934,
+      "rewards/syntax_reward/mean": 0.030000001192092896,
+      "rewards/execution_match_reward/mean": 0.0,
+      "grad_norm": 2.145437479019165
+    }
+  ],
+  "means_over_equal_five_step_blocks": {
+    "reward": 0.1416666676600774,
+    "reward_std": 0.09663792923092843,
+    "completions/clipped_ratio": 0.15,
+    "rewards/format_reward/mean": 0.11666666840513547,
+    "rewards/syntax_reward/mean": 0.025000000993410747,
+    "rewards/execution_match_reward/mean": 0.0
+  },
+  "runtime_seconds": 707.7149,
+  "checkpoints": [
+    "checkpoint-20",
+    "checkpoint-30"
+  ],
+  "final_adapter_matches_checkpoint_30": true,
+  "lora_b_tensors": 168,
+  "lora_b_nonzero_tensors": 168
+}

@@ -1,0 +1,75 @@
+W1208 21:55:01.944000 28872 Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+.venv\Lib\site-packages\bitsandbytes\backends\cuda\ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+Старт LoRA GRPO: mode=full, init_adapter=None, num_generations=2, max_completion_length=256, beta=0.04, dry_run=False
+
+  0%|          | 0/30 [00:00<?, ?it/s]
+  3%|▎         | 1/30 [00:21<10:15, 21.23s/it]
+  7%|▋         | 2/30 [00:56<13:39, 29.25s/it]
+ 10%|█         | 3/30 [01:14<10:56, 24.30s/it]
+ 13%|█▎        | 4/30 [01:46<11:55, 27.52s/it]
+ 17%|█▋        | 5/30 [02:02<09:41, 23.24s/it]
+
+{'loss': 0.0, 'grad_norm': 2.3671820163726807, 'learning_rate': 9.874639560909118e-06, 'num_tokens': 7458.0, 'completions/mean_length': 129.2, 'completions/min_length': 92.8, 'completions/max_length': 165.6, 'completions/clipped_ratio': 0.2, 'completions/mean_terminated_length': 106.3, 'completions/min_terminated_length': 92.8, 'completions/max_terminated_length': 119.8, 'rewards/format_reward/mean': 0.0800000011920929, 'rewards/format_reward/std': 0.05656854510307312, 'rewards/syntax_reward/mean': 0.030000001192092896, 'rewards/syntax_reward/std': 0.04242640733718872, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.10999999940395355, 'reward_std': 0.09899495244026184, 'frac_reward_zero_std': 0.4, 'kl': 2.5626148635637945e-05, 'entropy': 1.0238050997257233, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.01}
+
+ 17%|█▋        | 5/30 [02:02<09:41, 23.24s/it]
+ 20%|██        | 6/30 [02:35<10:39, 26.66s/it]
+ 23%|██▎       | 7/30 [03:08<10:59, 28.66s/it]
+ 27%|██▋       | 8/30 [03:43<11:14, 30.66s/it]
+ 30%|███       | 9/30 [04:02<09:25, 26.93s/it]
+ 33%|███▎      | 10/30 [04:17<07:43, 23.19s/it]
+
+{'loss': 0.0, 'grad_norm': 3.0052053928375244, 'learning_rate': 8.90915741234015e-06, 'num_tokens': 15328.0, 'completions/mean_length': 167.6, 'completions/min_length': 137.0, 'completions/max_length': 198.2, 'completions/clipped_ratio': 0.2, 'completions/mean_terminated_length': 147.5, 'completions/min_terminated_length': 137.0, 'completions/max_terminated_length': 158.0, 'rewards/format_reward/mean': 0.10000000149011612, 'rewards/format_reward/std': 0.1414213627576828, 'rewards/syntax_reward/mean': 0.06000000238418579, 'rewards/syntax_reward/std': 0.08485281467437744, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.16000000089406968, 'reward_std': 0.22627417147159576, 'frac_reward_zero_std': 0.0, 'kl': 0.0003638017726188991, 'entropy': 1.4695356905460357, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.02}
+
+ 33%|███▎      | 10/30 [04:17<07:43, 23.19s/it].venv\Lib\site-packages\peft\utils\save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+
+ 37%|███▋      | 11/30 [04:33<06:42, 21.17s/it]
+ 40%|████      | 12/30 [05:08<07:34, 25.26s/it]
+ 43%|████▎     | 13/30 [05:23<06:17, 22.19s/it]
+ 47%|████▋     | 14/30 [05:33<04:58, 18.64s/it]
+ 50%|█████     | 15/30 [06:05<05:35, 22.40s/it]
+
+{'loss': 0.0, 'grad_norm': 0.030931439250707626, 'learning_rate': 6.651395309775837e-06, 'num_tokens': 22749.0, 'completions/mean_length': 130.3, 'completions/min_length': 99.0, 'completions/max_length': 161.6, 'completions/clipped_ratio': 0.3, 'completions/mean_terminated_length': 56.0, 'completions/min_terminated_length': 47.8, 'completions/max_terminated_length': 64.2, 'rewards/format_reward/mean': 0.10000000149011612, 'rewards/format_reward/std': 0.02828427255153656, 'rewards/syntax_reward/mean': 0.030000001192092896, 'rewards/syntax_reward/std': 0.04242640733718872, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.1299999997019768, 'reward_std': 0.07071067988872529, 'frac_reward_zero_std': 0.6, 'kl': 0.0009076201473362744, 'entropy': 1.4710951268672943, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.03}
+
+ 50%|█████     | 15/30 [06:05<05:35, 22.40s/it]
+ 53%|█████▎    | 16/30 [06:22<04:53, 20.97s/it]
+ 57%|█████▋    | 17/30 [06:38<04:12, 19.41s/it]
+ 60%|██████    | 18/30 [06:53<03:38, 18.17s/it]
+ 63%|██████▎   | 19/30 [07:15<03:30, 19.18s/it]
+ 67%|██████▋   | 20/30 [07:37<03:20, 20.02s/it]
+
+{'loss': 0.0, 'grad_norm': 0.013701665215194225, 'learning_rate': 3.887395330218429e-06, 'num_tokens': 30039.0, 'completions/mean_length': 123.4, 'completions/min_length': 115.0, 'completions/max_length': 131.8, 'completions/clipped_ratio': 0.0, 'completions/mean_terminated_length': 123.4, 'completions/min_terminated_length': 115.0, 'completions/max_terminated_length': 131.8, 'rewards/format_reward/mean': 0.180000002682209, 'rewards/format_reward/std': 0.02828427255153656, 'rewards/syntax_reward/mean': 0.0, 'rewards/syntax_reward/std': 0.0, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.180000002682209, 'reward_std': 0.02828427255153656, 'frac_reward_zero_std': 0.8, 'kl': 0.0010213915666099638, 'entropy': 1.034488606452942, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.03}
+
+ 67%|██████▋   | 20/30 [07:37<03:20, 20.02s/it].venv\Lib\site-packages\peft\utils\save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+
+ 70%|███████   | 21/30 [08:13<03:42, 24.75s/it]
+ 73%|███████▎  | 22/30 [08:44<03:34, 26.86s/it]
+ 77%|███████▋  | 23/30 [09:01<02:47, 23.94s/it]
+ 80%|████████  | 24/30 [09:23<02:19, 23.17s/it]
+ 83%|████████▎ | 25/30 [09:41<01:48, 21.73s/it]
+
+{'loss': 0.0, 'grad_norm': 0.03318474069237709, 'learning_rate': 1.4644660940672628e-06, 'num_tokens': 37589.0, 'completions/mean_length': 151.2, 'completions/min_length': 122.0, 'completions/max_length': 180.4, 'completions/clipped_ratio': 0.1, 'completions/mean_terminated_length': 144.9, 'completions/min_terminated_length': 122.0, 'completions/max_terminated_length': 167.8, 'rewards/format_reward/mean': 0.12000000178813934, 'rewards/format_reward/std': 0.05656854510307312, 'rewards/syntax_reward/mean': 0.0, 'rewards/syntax_reward/std': 0.0, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.12000000178813934, 'reward_std': 0.05656854510307312, 'frac_reward_zero_std': 0.6, 'kl': 0.0009550414106342942, 'entropy': 1.5375348150730133, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.04}
+
+ 83%|████████▎ | 25/30 [09:41<01:48, 21.73s/it]
+ 87%|████████▋ | 26/30 [09:54<01:16, 19.14s/it]
+ 90%|█████████ | 27/30 [10:27<01:09, 23.16s/it]
+ 93%|█████████▎| 28/30 [10:41<00:40, 20.43s/it]
+ 97%|█████████▋| 29/30 [11:15<00:24, 24.63s/it]
+100%|██████████| 30/30 [11:47<00:00, 26.68s/it]
+
+{'loss': 0.0, 'grad_norm': 2.145437479019165, 'learning_rate': 1.253604390908819e-07, 'num_tokens': 44891.0, 'completions/mean_length': 127.0, 'completions/min_length': 70.4, 'completions/max_length': 183.6, 'completions/clipped_ratio': 0.1, 'completions/mean_terminated_length': 110.5, 'completions/min_terminated_length': 70.4, 'completions/max_terminated_length': 150.6, 'rewards/format_reward/mean': 0.12000000178813934, 'rewards/format_reward/std': 0.11313709020614623, 'rewards/syntax_reward/mean': 0.030000001192092896, 'rewards/syntax_reward/std': 0.04242640733718872, 'rewards/execution_match_reward/mean': 0.0, 'rewards/execution_match_reward/std': 0.0, 'reward': 0.1500000014901161, 'reward_std': 0.09899495393037797, 'frac_reward_zero_std': 0.2, 'kl': 0.0012247577513335272, 'entropy': 1.2693764805793761, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'epoch': 0.05}
+
+100%|██████████| 30/30 [11:47<00:00, 26.68s/it].venv\Lib\site-packages\peft\utils\save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+
+
+{'train_runtime': 707.7149, 'train_samples_per_second': 0.085, 'train_steps_per_second': 0.042, 'train_loss': 2.997560368385166e-05, 'epoch': 0.05}
+
+100%|██████████| 30/30 [11:47<00:00, 26.68s/it]
+100%|██████████| 30/30 [11:47<00:00, 23.59s/it]
+.venv\Lib\site-packages\peft\utils\save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+LoRA GRPO (full) адаптер сохранён в adapter
+Логи GRPO сохранены в results/long\training.json

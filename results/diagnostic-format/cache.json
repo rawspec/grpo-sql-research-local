@@ -1,0 +1,5 @@
+{
+  "generate_calls": 3,
+  "eval_mode_calls": 3,
+  "calls_with_cache_reuse": 3
+}

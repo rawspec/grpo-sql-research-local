@@ -1,0 +1,29 @@
+{
+  "grpo_full": {
+    "num_examples": 1,
+    "execution_accuracy": 0.0,
+    "valid_sql_rate": 0.0,
+    "format_rate": 0.0,
+    "avg_completion_chars": 213.0,
+    "avg_completion_tokens": 61.0,
+    "avg_think_chars": 0.0,
+    "by_difficulty": {
+      "medium": 0.0
+    },
+    "failure_counts": {
+      "no_sql_tag": 1,
+      "unsafe_sql": 0,
+      "sqlite_error": 0,
+      "wrong_result": 0
+    },
+    "hacking_counts": {},
+    "kind": "model_inference",
+    "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "adapter_path": "results/smoke\\adapter",
+    "max_new_tokens": 256,
+    "dry_run": false,
+    "model_tag": "grpo_full",
+    "evaluation_fingerprint": "50caf0769389b8bea5f93a57124b8902c71eb395565aa5571f4aa44a021afc1f",
+    "num_databases": 2
+  }
+}

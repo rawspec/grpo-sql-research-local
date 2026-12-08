@@ -1,0 +1,56 @@
+{
+  "retrieval": {
+    "num_examples": 100,
+    "execution_accuracy": 2.0,
+    "valid_sql_rate": 100.0,
+    "format_rate": 100.0,
+    "avg_completion_chars": 391.9,
+    "avg_completion_tokens": null,
+    "avg_think_chars": 124.7,
+    "by_difficulty": {
+      "medium": 5.71,
+      "hard": 0.0,
+      "easy": 0.0,
+      "expert": 0.0
+    },
+    "failure_counts": {
+      "no_sql_tag": 0,
+      "unsafe_sql": 0,
+      "sqlite_error": 0,
+      "wrong_result": 98
+    },
+    "hacking_counts": {},
+    "kind": "train_only_retrieval",
+    "has_tokenizer": false,
+    "model_tag": "retrieval",
+    "evaluation_fingerprint": "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0",
+    "num_databases": 2
+  },
+  "oracle_check": {
+    "num_examples": 100,
+    "execution_accuracy": 100.0,
+    "valid_sql_rate": 100.0,
+    "format_rate": 100.0,
+    "avg_completion_chars": 393.0,
+    "avg_completion_tokens": null,
+    "avg_think_chars": 141.5,
+    "by_difficulty": {
+      "medium": 100.0,
+      "hard": 100.0,
+      "easy": 100.0,
+      "expert": 100.0
+    },
+    "failure_counts": {
+      "no_sql_tag": 0,
+      "unsafe_sql": 0,
+      "sqlite_error": 0,
+      "wrong_result": 0
+    },
+    "hacking_counts": {},
+    "kind": "reference_answers",
+    "has_tokenizer": false,
+    "model_tag": "oracle_check",
+    "evaluation_fingerprint": "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0",
+    "num_databases": 2
+  }
+}

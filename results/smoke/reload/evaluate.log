@@ -1,0 +1,37 @@
+W1208 21:49:14.164000 28496 Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+.venv\Lib\site-packages\bitsandbytes\backends\cuda\ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+
+Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+.venv\Lib\site-packages\bitsandbytes\backends\cuda\ops.py:464: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+
+Evaluating: 100%|██████████| 1/1 [00:14<00:00, 14.87s/it]
+Evaluating: 100%|██████████| 1/1 [00:14<00:00, 14.87s/it]
+{
+  "num_examples": 1,
+  "execution_accuracy": 0.0,
+  "valid_sql_rate": 0.0,
+  "format_rate": 0.0,
+  "avg_completion_chars": 213.0,
+  "avg_completion_tokens": 61.0,
+  "avg_think_chars": 0.0,
+  "by_difficulty": {
+    "medium": 0.0
+  },
+  "failure_counts": {
+    "no_sql_tag": 1,
+    "unsafe_sql": 0,
+    "sqlite_error": 0,
+    "wrong_result": 0
+  },
+  "hacking_counts": {},
+  "kind": "model_inference",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter_path": "D:\\folders\\grpo\\artifacts-local-2026-12-08\\smoke\\adapter",
+  "max_new_tokens": 256,
+  "dry_run": false,
+  "model_tag": "grpo_full",
+  "evaluation_fingerprint": "50caf0769389b8bea5f93a57124b8902c71eb395565aa5571f4aa44a021afc1f",
+  "num_databases": 2
+}
