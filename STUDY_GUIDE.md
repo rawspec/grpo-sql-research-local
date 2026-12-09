@@ -1,6 +1,6 @@
 # STUDY_GUIDE: Теория LLM Post-Training и RLVR для собеседования
 
-Конспект ключевых концепций, применённых в `grpo-sql-research`, в формате подготовки к техническому интервью (GigaChat RL Research / VK Tech).
+Конспект ключевых концепций, применённых в `grpo-sql-research`, в формате подготовки к техническому интервью по LLM post-training и RLVR.
 
 ---
 

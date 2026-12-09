@@ -19,6 +19,34 @@
 - **Эксперимент с промптом.** Вариант с одной парой реплик в качестве примера поднял `reward` по шагам до 0,10, 0,10 и 0,15. На первом шаге обнаружен `NaN` нормы градиента, на следующих двух шагах нормы были конечными. Для длинного обучения и оценки применялся один и тот же промпт. [Короткая проверка](results/diagnostic-chat/training.json) · [Промпт](scripts/run_local.py)
 - **Обучение.** 30 шагов за 11 минут 48 секунд, сохранение каждые 10 шагов. Средние `reward`, `reward_std` и `completions/clipped_ratio` составили 0,142, 0,097 и 15%. Награду дали формат и исполнимость SQL. Тензоры итогового адаптера совпадают с тензорами `checkpoint-30`. [Сводка обучения](results/long/training-summary.json) · [Настройки](results/long/run-config.json) · [Чекпоинты для продолжения](https://github.com/rawspec/grpo-sql-research-local/releases/tag/windows-grpo-30)
 
+## Сравнение предыдущей модели с Qwen2.5-1.5B
+
+Новая оценка использует те же 100 validation-вопросов и два SQLite-снимка. Base у новой модели совпал с эталонным результатом в 19 случаях; после 30 шагов GRPO от Base — в 21. Доля исполнимого SQL выросла с 71% до 82%, формат — с 21% до 99%. SFT на 600 примерах поднял формат до 98%, но уронил точное совпадение до 4%, поэтому GRPO запускался от Base.
+
+| Этап | Точное совпадение | Исполнимый SQL | Формат |
+| --- | ---: | ---: | ---: |
+| Предыдущая Qwen2.5-0.5B + GRPO | 1 / 100 | 14% | 87% |
+| Qwen2.5-1.5B Base | 19 / 100 | 71% | 21% |
+| Qwen2.5-1.5B SFT | 4 / 100 | 38% | 98% |
+| Qwen2.5-1.5B GRPO от Base | 21 / 100 | 82% | 99% |
+
+[Полный отчет](results/qwen2.5-1.5b-comparison/REPORT.md) · [Сравнение метрик](results/qwen2.5-1.5b-comparison/model_comparison.png) · [Динамика обучения](results/qwen2.5-1.5b-comparison/training_dynamics.png) · [Ответы и метрики](results/qwen2.5-1.5b-comparison/)
+
+Старый 0.5B результат использовал few-shot prompt, поэтому сравнение моделей служит ориентиром; прямое сравнение Base/SFT/GRPO для 1.5B идет на одинаковых условиях.
+
+```powershell
+$env:HF_HOME = "$PWD\.hf"
+& $python -m src.run_comparison --model_name Qwen/Qwen2.5-1.5B-Instruct --max_samples 100 --sft_epochs 2 --grpo_steps 30
+```
+
+Продолжить сравнение после уже выполненных Base- и SFT-этапов можно так:
+
+```powershell
+& $python -m src.run_comparison --resume --grpo_init base --sft_adapter artifacts/qwen2.5-1.5b-comparison/sft_lora
+```
+
+Адаптеры и временные файлы сохраняются локально в `artifacts/qwen2.5-1.5b-comparison/` и не входят в репозиторий. Метрики, ответы, графики и `REPORT.md` находятся в `results/qwen2.5-1.5b-comparison/`. Этот запуск использует QLoRA 4-bit; веса модели автоматически скачиваются в `HF_HOME`.
+
 ## Воспроизведение
 
 Команды выполняются в PowerShell из корня репозитория. Пример использует Python 3.12 и NVIDIA GPU, совместимую с PyTorch CUDA 13.0. Базовые веса скачиваются из Hugging Face при первом запуске.

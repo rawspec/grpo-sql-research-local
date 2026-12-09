@@ -1,0 +1,13 @@
+{
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "seed": 42,
+  "validation_examples": 100,
+  "sft_epochs": 2,
+  "grpo_steps": 30,
+  "grpo_init": "base",
+  "sft_adapter": "not included (local artifact)",
+  "evaluation_fingerprints": [
+    "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0"
+  ],
+  "adapter_weights_included": false
+}

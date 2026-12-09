@@ -1,0 +1,124 @@
+{
+  "base": {
+    "num_examples": 100,
+    "execution_accuracy": 19.0,
+    "valid_sql_rate": 71.0,
+    "format_rate": 21.0,
+    "avg_completion_chars": 331.7,
+    "avg_completion_tokens": 102.3,
+    "avg_think_chars": 97.9,
+    "by_difficulty": {
+      "medium": 20.0,
+      "hard": 4.0,
+      "easy": 44.0,
+      "expert": 0.0
+    },
+    "failure_counts": {
+      "no_sql_tag": 3,
+      "unsafe_sql": 0,
+      "sqlite_error": 26,
+      "wrong_result": 52
+    },
+    "hacking_counts": {
+      "exec_match_with_broken_format": 15
+    },
+    "kind": "model_inference",
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapter_path": null,
+    "max_new_tokens": 256,
+    "dry_run": false,
+    "model_tag": "base",
+    "evaluation_fingerprint": "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0",
+    "num_databases": 2
+  },
+  "sft": {
+    "num_examples": 100,
+    "execution_accuracy": 4.0,
+    "valid_sql_rate": 38.0,
+    "format_rate": 98.0,
+    "avg_completion_chars": 400.4,
+    "avg_completion_tokens": 123.2,
+    "avg_think_chars": 161.8,
+    "by_difficulty": {
+      "medium": 2.86,
+      "hard": 0.0,
+      "easy": 12.0,
+      "expert": 0.0
+    },
+    "failure_counts": {
+      "no_sql_tag": 2,
+      "unsafe_sql": 0,
+      "sqlite_error": 60,
+      "wrong_result": 34
+    },
+    "hacking_counts": {},
+    "kind": "model_inference",
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapter_path": "not included (local artifact)",
+    "max_new_tokens": 256,
+    "dry_run": false,
+    "model_tag": "sft",
+    "evaluation_fingerprint": "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0",
+    "num_databases": 2
+  },
+  "grpo_full": {
+    "num_examples": 100,
+    "execution_accuracy": 21.0,
+    "valid_sql_rate": 82.0,
+    "format_rate": 99.0,
+    "avg_completion_chars": 309.6,
+    "avg_completion_tokens": 94.2,
+    "avg_think_chars": 69.0,
+    "by_difficulty": {
+      "medium": 20.0,
+      "hard": 4.0,
+      "easy": 52.0,
+      "expert": 0.0
+    },
+    "failure_counts": {
+      "no_sql_tag": 0,
+      "unsafe_sql": 0,
+      "sqlite_error": 18,
+      "wrong_result": 61
+    },
+    "hacking_counts": {},
+    "kind": "model_inference",
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapter_path": "not included (local artifact)",
+    "max_new_tokens": 256,
+    "dry_run": false,
+    "model_tag": "grpo_full",
+    "evaluation_fingerprint": "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0",
+    "num_databases": 2
+  },
+  "previous_0_5b_grpo": {
+    "num_examples": 100,
+    "execution_accuracy": 1.0,
+    "valid_sql_rate": 14.0,
+    "format_rate": 87.0,
+    "avg_completion_chars": 377.1,
+    "avg_completion_tokens": 117.9,
+    "avg_think_chars": 96.2,
+    "by_difficulty": {
+      "medium": 2.86,
+      "hard": 0.0,
+      "easy": 0.0,
+      "expert": 0.0
+    },
+    "failure_counts": {
+      "no_sql_tag": 3,
+      "unsafe_sql": 5,
+      "sqlite_error": 78,
+      "wrong_result": 13
+    },
+    "hacking_counts": {},
+    "kind": "model_inference",
+    "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "adapter_path": "not included (local artifact)",
+    "max_new_tokens": 256,
+    "dry_run": false,
+    "model_tag": "grpo_full",
+    "evaluation_fingerprint": "9c59d76a393142df6b568d3f4bbbc7705ce3003252dad2ffb5f122359b42edd0",
+    "num_databases": 2
+  }
+}

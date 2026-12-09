@@ -28,7 +28,7 @@ Evaluating: 100%|██████████| 1/1 [00:14<00:00, 14.87s/it]
   "hacking_counts": {},
   "kind": "model_inference",
   "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
-  "adapter_path": "D:\\folders\\grpo\\artifacts-local-2026-12-08\\smoke\\adapter",
+  "adapter_path": "adapter",
   "max_new_tokens": 256,
   "dry_run": false,
   "model_tag": "grpo_full",

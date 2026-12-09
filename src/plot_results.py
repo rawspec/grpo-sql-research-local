@@ -18,10 +18,11 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ARTIFACTS = PROJECT_ROOT / "artifacts"
 
 MODEL_ORDER = [
+    ("previous_0_5b_grpo", "Previous\n(Qwen2.5-0.5B + GRPO)"),
     ("base", "Base\n(Qwen2.5-1.5B)"),
     ("sft", "LoRA SFT"),
     ("grpo_exec_only", "GRPO\n(exec_only)"),
-    ("grpo_full", "GRPO\n(full)"),
+    ("grpo_full", "GRPO\n(from base)"),
 ]
 
 
